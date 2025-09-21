@@ -1,0 +1,73 @@
+.emergency-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #e5f2ff; /* A calming, light blue background */
+}
+
+.emergency-content {
+  background-color: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.emergency-content h1 {
+  color: #c62828; /* A strong red for urgency */
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.emergency-content p {
+  color: #444;
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.helpline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.helpline-item {
+  background-color: #fff3e0; /* A soft, warm background */
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.helpline-item h3 {
+  color: #d32f2f;
+  margin-top: 0;
+}
+
+.helpline-item p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.helpline-button {
+  display: inline-block;
+  background-color: #d32f2f;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.helpline-button:hover {
+  background-color: #c62828;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 30px;
+}

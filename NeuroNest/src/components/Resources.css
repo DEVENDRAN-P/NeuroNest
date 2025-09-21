@@ -1,0 +1,74 @@
+/* Resources.css */
+
+.resources-page {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.resources-page h2 {
+  text-align: center;
+  color: #1a237e;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.resources-page > p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.resource-list {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.resource-item {
+  background-color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resource-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.resource-item h3 {
+  color: #1a237e;
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.resource-item p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.resource-item a {
+  color: #6a1b9a;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 10px;
+  align-self: flex-start;
+}
+
+.resource-item a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .resource-list {
+    grid-template-columns: 1fr;
+  }
+}
